@@ -278,6 +278,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [Hacker News Groups](https://github.com/antontarasenko/hacker-news-groups)
 - [Hacker News TLDR Podcast](https://open.spotify.com/show/3lGKG0r7A6DB25bz7ONkub?si=79e95c9d70de4c98)
 - [Hacker News Undocumented Features and Behaviors](https://github.com/minimaxir/hacker-news-undocumented)
+- [Hacker News RSS guide for threads and comment replies](https://getbrew.app/blog/hacker-news-rss-feed/#choose-a-hacker-news-feed)
 - [Hacker News Headlines](https://github.com/bodaso/hacker-news-headlines)
 
 ## API Wrappers

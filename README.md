@@ -287,3 +287,4 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 ## Contributing
 
 Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first.
+- [painscout](https://github.com/grain64-labs/painscout) – Pull what users complain about for any software product from Hacker News comments and GitHub issues, every item with its source link

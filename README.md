@@ -282,6 +282,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [Hacker News Headlines](https://github.com/bodaso/hacker-news-headlines)
 
 ## API Wrappers
+- [Groundsocial](https://groundsocial.dev/hackernews-api)
 - [hnconnector](https://github.com/mfiro/hnconnector)
 
 ## Contributing

@@ -50,6 +50,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [Clean Hacker News](https://adriel.co.nz/news/)
 - [Full Hacker News](http://www.fullhn.com/)
 - [Get HN Jobs](https://gethnjobs.com/) – Search and filter HN "Who is hiring?" posts, with daily email alerts
+- [Gistbyte](https://gistbyte.akimworks.com) – Top Hacker News stories with short AI summaries, plus Product Hunt, Kickstarter and engineering blog posts
 - [HackerComments](http://www.hackercomments.ai)
 - [HackYourNews](https://hackyournews.com/) – AI summaries of the top HN stories
 - [Hacker News Daily](http://www.daemonology.net/hn-daily/)

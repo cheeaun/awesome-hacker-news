@@ -52,7 +52,6 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [Get HN Jobs](https://gethnjobs.com/) – Search and filter HN "Who is hiring?" posts, with daily email alerts
 - [HackerComments](http://www.hackercomments.ai)
 - [HackYourNews](https://hackyournews.com/) – AI summaries of the top HN stories
-- [Hacker News Books](https://hackernewsbooks.com/)
 - [Hacker News Daily](http://www.daemonology.net/hn-daily/)
 - [Hacker News in Chinese](https://hn.buzzing.cc/)
 - [HN Top10](https://news.archerlab.dev) – Daily top 10 Hacker News stories translated and summarized in Korean
@@ -71,7 +70,6 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - - [HN Digest](https://o-server.main.jp/hacker-news/en/) - Daily digest of the top 30 Hacker News stories with AI-written summaries and analysis. Available in English, Japanese, Chinese and Spanish, with daily rankings and an RSS feed.
 - [HN Games](https://hn-games.marcolabarile.me/) - Videogames made by the HN community
 - [HN Hiring Mapped](http://gaganpreet.github.io/hn-hiring-mapped/src/web/)
-- [HN Push](https://www.hnpush.com)
 - [HN Ratio](https://paradite.github.io/hn-ratio/)
 - [HN Reader](https://next-hn-reader.vercel.app/)
 - [HNHIRING](http://hnhiring.com/)
@@ -107,7 +105,6 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 
 ### Email
 
-- [AskHN Digest](https://askhndigest.com/)
 - [Hacker News Digest](http://www.hndigest.com/)
 - [Hacker Newsletter](https://hackernewsletter.com/)
 - [HN Mail](https://hnmail.io)
@@ -193,13 +190,11 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 
 ### iOS
 
-- [Boreal](https://itunes.apple.com/us/app/boreal-a-hacker-news-client/id925851179?ls=1&mt=8)
 - [Gem for Hacker News](https://github.com/Livinglist/Gem)
 - [HACK for Hacker News](https://itunes.apple.com/us/app/hack-for-hacker-news-developer/id1464477788?mt=8)
 - [Hack Later](http://brushedtype.co/apps/hack-later/)
 - [Hacker Feed](https://itunes.apple.com/us/app/hacker-feed/id1451386900)
 - [Hacker News Reader](https://www.hn-reader.com)
-- [Hacker News by Reapp](https://itunes.apple.com/us/app/hacker-news-by-reapp/id972297110)
 - [Hacker News Client](http://hnclient.weebly.com/)
 - [Hackery](https://itunes.apple.com/us/app/hackery-hacker-news-stories/id1095090759)
 - [Hacki for Hacker News](https://github.com/Livinglist/Hacki)
@@ -224,10 +219,8 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [HN-Android](https://github.com/manmal/hn-android/)
 - [hn2](https://github.com/ndom91/android-hn)
 - [Materialistic](https://f-droid.org/de/packages/io.github.hidroh.materialistic/)
-- [Panda](https://play.google.com/store/apps/details?id=uk.co.elliotmurray.hackernews)
 - [Pumpkin Reader](https://github.com/pumpkinz/pumpkin-reader)
 - [Trilby for Hacker News](https://play.google.com/store/apps/details?id=com.failab.trilby)
-- [Void News - HackerNews Dark Bulletin](https://play.google.com/store/apps/details?id=com.polymath.voidnews)
 - [Harmonic for Hacker News](https://play.google.com/store/apps/details?id=com.simon.harmonichackernews)
 
 ### Windows Phone
@@ -272,14 +265,13 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 ### Telegram
 
 - [Hacker News Feed](https://t.me/hacker_news_feed)
-- [Hacker News Top 10](https://t.me/hntop10) - [Source](https://github.com/mfiro/hckrnews-top-10)
+- [Hacker News Top 10](https://t.me/hntop10)
 
 ## Resources
 
 - [Hacker News Groups](https://github.com/antontarasenko/hacker-news-groups)
 - [Hacker News TLDR Podcast](https://open.spotify.com/show/3lGKG0r7A6DB25bz7ONkub?si=79e95c9d70de4c98)
 - [Hacker News Undocumented Features and Behaviors](https://github.com/minimaxir/hacker-news-undocumented)
-- [Hacker News Headlines](https://github.com/bodaso/hacker-news-headlines)
 
 ## API Wrappers
 - [hnconnector](https://github.com/mfiro/hnconnector)

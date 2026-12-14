@@ -275,6 +275,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 
 ## API Wrappers
 - [hnconnector](https://github.com/mfiro/hnconnector)
+- [reddit-hn-painpoint-mcp](https://github.com/siopenany/just-mcps/tree/main/packages/reddit-hn-painpoint-mcp)
 
 ## Contributing
 

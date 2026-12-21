@@ -270,6 +270,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 
 ## Resources
 
+- [WouldPay Radar](https://wtp.dsh-yi.us.ci/) - 2,151 first-person willingness-to-pay statements mined from 2026 Hacker News comments, searchable with links back to the original threads.
 - [Hacker News Groups](https://github.com/antontarasenko/hacker-news-groups)
 - [Hacker News TLDR Podcast](https://open.spotify.com/show/3lGKG0r7A6DB25bz7ONkub?si=79e95c9d70de4c98)
 - [Hacker News Undocumented Features and Behaviors](https://github.com/minimaxir/hacker-news-undocumented)

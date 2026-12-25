@@ -278,6 +278,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 ## API Wrappers
 - [hnconnector](https://github.com/mfiro/hnconnector)
 - [DataRelay Hacker News Scraper](https://apify.com/datarelay/hacker-news-scraper)
+- [Hacker News Job Scraper (Who is Hiring)](https://apify.com/getascraper/hn-hiring-scraper)
 
 ## Contributing
 

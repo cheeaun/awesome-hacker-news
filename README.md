@@ -81,6 +81,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [React HN](http://insin.github.io/react-hn/)
 - [SmackerNews](https://smackernews.com/)
 - [The Hacker Classics](http://jsomers.net/hn/)
+- [The HN Paper](https://langosta.online/hn/): the most talked about stories of the last day on one list that ends, with their comments. New every morning.
 - [Timbo's Hacker News Reader](https://www.thnr.net/)
 - [HN Time Machine](https://aiparte.ro/examples/hn/) – HN comments AI generated summary (Romanian)
 - [underscore HN](https://underscore-hn.vercel.app/)

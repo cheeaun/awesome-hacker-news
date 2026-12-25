@@ -77,6 +77,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [HNWasm](https://glipitch.github.io/hnwasm/)
 - [Lindy Hacker News Library](https://hn.lindylearn.io/)
 - [Lotus Reader](https://lotusreader.netlify.app/)
+- [Made the Front](https://madethefront.com) - Tracks Hacker News front page rankings and gives each story a badge for its best placement.
 - [React HN](http://insin.github.io/react-hn/)
 - [SmackerNews](https://smackernews.com/)
 - [The Hacker Classics](http://jsomers.net/hn/)

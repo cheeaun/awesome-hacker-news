@@ -86,6 +86,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [underscore HN](https://underscore-hn.vercel.app/)
 - [visual.hcker.news](https://hn.is-ai-good-yet.com) – Hacker News with preview thumbnails, Open Graph metadata, descriptions, and position trends
 - [whnex](https://whnex.com/)
+- [Firsthand.today](https://firsthand.today) – Daily Hacker News reads on first-hand AI practice, with distilled takeaways from the HN comment threads.
 
 ### Mobile Web
 

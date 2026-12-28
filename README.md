@@ -80,6 +80,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [Made the Front](https://madethefront.com) - Tracks Hacker News front page rankings and gives each story a badge for its best placement.
 - [React HN](http://insin.github.io/react-hn/)
 - [SmackerNews](https://smackernews.com/)
+- [Spotter](https://meetspotter.com/tools/hacker-news-lead-finder) – Finds HN posts asking for a product like yours and scores buying intent (free lead finder, paid alerts)
 - [The Hacker Classics](http://jsomers.net/hn/)
 - [Timbo's Hacker News Reader](https://www.thnr.net/)
 - [HN Time Machine](https://aiparte.ro/examples/hn/) – HN comments AI generated summary (Romanian)

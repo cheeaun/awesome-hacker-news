@@ -274,6 +274,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [Hacker News Groups](https://github.com/antontarasenko/hacker-news-groups)
 - [Hacker News TLDR Podcast](https://open.spotify.com/show/3lGKG0r7A6DB25bz7ONkub?si=79e95c9d70de4c98)
 - [Hacker News Undocumented Features and Behaviors](https://github.com/minimaxir/hacker-news-undocumented)
+- [Show HN posting times and outcomes across 50,545 posts](https://launchmargo.com/guides/best-time-to-post-on-show-hn)
 
 ## API Wrappers
 - [hnconnector](https://github.com/mfiro/hnconnector)

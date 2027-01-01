@@ -276,6 +276,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [Hacker News Undocumented Features and Behaviors](https://github.com/minimaxir/hacker-news-undocumented)
 
 ## API Wrappers
+- [Groundsocial](https://groundsocial.dev/hackernews-api)
 - [hnconnector](https://github.com/mfiro/hnconnector)
 - [DataRelay Hacker News Scraper](https://apify.com/datarelay/hacker-news-scraper)
 

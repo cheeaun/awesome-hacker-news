@@ -103,6 +103,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [Hacker News RSS](https://hnrss.github.io/)
 - [HNapp](http://hnapp.com/)
 - [Hacker News RSS](https://hackernewsrss.com/)
+- [Voilr RSS URL Builder for HNRSS searches and point thresholds](https://voilr.com/rss-feed-builder)
 
 ### Email
 

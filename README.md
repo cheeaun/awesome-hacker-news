@@ -45,6 +45,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 
 - [alt.hn](https://alt-hn.vercel.app/)
 - [ASCII Press](https://asciipress.brightmirror.co/)
+- [BetterHacker](https://labs.anaskhan.me/betterhacker/) - Hacker News frontend with live website previews, 500-story infinite scrolling, browser-free PDF previews, and blocker fallback cards.
 - [Brutalist Hacker News](https://brutalisthackernews.com)
 - [CheckHN](https://checkhn.ad-si.com/)
 - [Clean Hacker News](https://adriel.co.nz/news/)

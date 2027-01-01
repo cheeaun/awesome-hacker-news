@@ -251,6 +251,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 - [HackerFeed](https://github.com/pratyushprakash/HackerFeed)
 - [Hackernews CLI](https://github.com/mtharrison/hackernews)
 - [Haxor-News](https://github.com/donnemartin/haxor-news)
+- [HN Hiring Review](https://github.com/ProgLover15/hn-hiring-review)
 - [Node HackerNews](https://github.com/headcanon/node-hn)
 - [Pyhn](https://github.com/socketubs/pyhn)
 - [Circumflex](https://github.com/bensadeh/circumflex)
